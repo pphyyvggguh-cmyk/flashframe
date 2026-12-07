@@ -1,0 +1,6 @@
+{
+  "name": "FLASHFRAME",
+  "description": "FLASHFRAME — Capture. Create. Keep Forever. A complete digital photobooth studio with automatic multi-photo theme composition, HD print export, and email delivery.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
